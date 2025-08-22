@@ -1,0 +1,17 @@
+{
+  "project_folder": "/Users/vanesaelizondorocha/Desktop/webscrapping",
+  "output_folder": "/Users/vanesaelizondorocha/Desktop/webscrapping",
+  "notebook_path": "/Users/vanesaelizondorocha/Desktop/webscrapping/Web Scraper FINAL ago15 1.ipynb",
+  "script_path": "",
+  "required_files": [
+    "Base filtrada HomeDepot 080825.xlsx",
+    "Base filtrada HomeDepot 110825.xlsx",
+    "Base filtrada HomeDepot 120825.xlsx",
+    "Base filtrada HomeDepot 130825.xlsx",
+    "Base filtrada HomeDepot 140825.xlsx",
+    "Base filtrada HomeDepot 150825.xlsx",
+    "catalogos.xlsx"
+  ],
+  "open_when_done": true,
+  "mode": "ipynb"
+}
